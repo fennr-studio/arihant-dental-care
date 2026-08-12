@@ -7,7 +7,7 @@ import { contact, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Book an appointment at Dentora, or get in touch with our team about treatments, insurance and emergencies.",
+    "Book an appointment at Arihant, or get in touch with our team about treatments, insurance and emergencies.",
   alternates: { canonical: "/contact" },
   openGraph: { title: `Contact – ${site.name}`, url: "/contact" },
 };
@@ -45,9 +45,9 @@ export default function ContactPage() {
             <div>
               <dt className="text-[var(--fs-label)] text-[var(--color-muted)]">Opening hours</dt>
               <dd className="t-h4 mt-2 leading-[1.35]">
-                Mon–Fri, 9AM–6PM
+                {contact.hoursWeekday}
                 <br />
-                Saturdays by appointment
+                {contact.hoursSunday}
               </dd>
             </div>
           </dl>

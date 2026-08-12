@@ -71,7 +71,7 @@ export function BookingSection() {
         <div className="relative min-h-[420px] overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-surface)] lg:min-h-full">
           <Image
             src={media.bookingPortrait}
-            alt="Dentora surgeon concentrating during a procedure"
+            alt="Arihant surgeon concentrating during a procedure"
             fill
             sizes="(max-width: 1024px) 100vw, 48vw"
             className="object-cover"

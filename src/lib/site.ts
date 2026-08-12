@@ -1,31 +1,39 @@
 /**
  * Site-wide constants.
  *
- * Every string here is transcribed from the Framer reference
- * (dentoraclinic.framer.website). Image URLs point at the original design's
- * CDN so the real assets are used rather than stand-ins — see README for how
- * to vendor them into /public instead.
+ * Layout and imagery come from the original Framer design; the copy has been
+ * rewritten for Arihant Dental Care, Kothrud, Pune.
+ *
+ * ─────────────────────────────────────────────────────────────────────────
+ * UNVERIFIED: every value in `contact` below was sourced from third-party
+ * directory listings (Google Maps, Eka Care), not from the clinic. Confirm
+ * the phone number, suite number and hours with the client before launch —
+ * aggregator listings for Indian clinics are frequently stale or carry
+ * call-tracking proxy numbers.
+ * ─────────────────────────────────────────────────────────────────────────
  */
 
 export const site = {
-  name: "Dentora",
-  wordmark: "DENTORA",
-  url: "https://dentoraclinic.example.com",
-  tagline: "Same-week appointments · Most insurance accepted · Open Saturdays",
+  name: "Arihant Dental Care",
+  wordmark: "ARIHANT",
+  url: "https://arihantdentalcare.example.com",
+  tagline: "Mon–Sat · 10:30 AM–2 PM & 6:30–9 PM · Kothrud Depot, Paud Road",
   description:
-    "Dentora is a modern dental clinic offering preventive, cosmetic, orthodontic and restorative care — from routine cleanings to Invisalign, implants and veneers.",
+    "Arihant Dental Care is a dental clinic in Kothrud, Pune offering preventive, cosmetic, orthodontic and restorative treatment — from cleanings and root canals to aligners, crowns and implants.",
   ogImage: "https://framerusercontent.com/assets/cwBTILGzBOWum8xPiUBOFRq2X5U.png",
 } as const;
 
 export const contact = {
-  phoneDisplay: "+902123450000",
-  phoneHref: "tel:+902123450000",
-  addressLine1: "1250 Oakwood Avenue",
-  addressLine2: "Austin, TX 78701",
+  phoneDisplay: "+91 92233 97999",
+  phoneHref: "tel:+919223397999",
+  addressLine1: "Shivdatta Plaza, Office No. 10, 2nd Floor",
+  addressLine2: "Paud Road, Near Kothrud Depot, Pune 411038",
+  /** Consulting hours, used by the contact page and booking section. */
+  hoursWeekday: "Mon–Sat · 10:30 AM–2:00 PM & 6:30 PM–9:00 PM",
+  hoursSunday: "Sunday · Closed",
   mapEmbed:
-    "https://maps.google.com/maps?q=1250%20Oakwood%20Avenue%20Austin%2C%20TX%2078701&z=15&output=embed",
-  mapLink:
-    "https://maps.google.com/maps?q=1250%20Oakwood%20Avenue%20Austin%2C%20TX%2078701",
+    "https://maps.google.com/maps?q=Arihant%20Dental%20Care%2C%20Paud%20Road%2C%20Kothrud%2C%20Pune%20411038&z=16&output=embed",
+  mapLink: "https://maps.app.goo.gl/CWQPAfbADMMrGfQo9",
 } as const;
 
 export type NavItem = { label: string; href: string };

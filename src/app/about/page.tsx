@@ -12,7 +12,7 @@ import { media, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Dentora was built around one idea: dentistry should feel calm, personal and precise. Meet the clinic behind healthier, more confident smiles.",
+    "Arihant was built around one idea: dentistry should feel calm, personal and precise. Meet the clinic behind healthier, more confident smiles.",
   alternates: { canonical: "/about" },
   openGraph: { title: `About – ${site.name}`, url: "/about" },
 };
@@ -37,9 +37,9 @@ export default function AboutPage() {
     <>
       <div id="about-intro">
         <PageHero
-          eyebrow="About Dentora"
+          eyebrow="About Arihant"
           title="Dedicated to Healthier, More Confident Smiles"
-          lead="Since opening our doors, Dentora has been built around one simple idea: dentistry should feel calm, personal, and precise. Our team combines advanced technology with a comfort-first approach so every visit leaves you smiling."
+          lead="Since opening our doors, Arihant has been built around one simple idea: dentistry should feel calm, personal, and precise. Our team combines advanced technology with a comfort-first approach so every visit leaves you smiling."
         />
       </div>
 
@@ -47,7 +47,7 @@ export default function AboutPage() {
         <Reveal className="relative aspect-[16/10] overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-surface)]">
           <Image
             src={media.aboutHero}
-            alt="Modern, calm dental treatment room at Dentora"
+            alt="Modern, calm dental treatment room at Arihant"
             fill
             priority
             sizes="100vw"
@@ -74,7 +74,7 @@ export default function AboutPage() {
           </div>
           <Reveal delay={140} className="flex flex-col gap-6">
             <p className="text-[var(--fs-lead)] leading-[1.5] text-[var(--color-ink-70)]">
-              Dentora began with a single treatment room and one belief: going to
+              Arihant began with a single treatment room and one belief: going to
               the dentist shouldn&rsquo;t feel like something to endure. From our
               first patient onward, we designed every detail &mdash; from the light
               in our waiting area to the way we explain each procedure &mdash;

@@ -1,8 +1,24 @@
-# Dentora
+# Arihant Dental Care
 
-A production Next.js reconstruction of the Dentora dental-clinic site, rebuilt
-from scratch against the Framer reference at `dentoraclinic.framer.website` and
-the supplied screenshots.
+Marketing site for Arihant Dental Care, Kothrud, Pune.
+
+The layout and imagery are a Next.js reconstruction of the "Dentora" Framer
+template (`dentoraclinic.framer.website`); the copy has been rewritten for
+Arihant. Imagery is still hot-linked from the template's CDN — see
+"Missing assets" below.
+
+## Before launch
+
+Three things in this repo are placeholder or unverified and must be settled
+with the clinic before this goes live:
+
+1. **Contact details** (`src/lib/site.ts`) — address, phone and hours come
+   from directory aggregators (Google Maps, Eka Care), not from the clinic.
+2. **Team roster** (`src/lib/content/people.ts`) — the template's invented
+   clinicians have been removed. Needs real names, roles and photographs.
+3. **Testimonials** (`src/lib/content/people.ts`) and **clinic stats**
+   (`src/components/sections/StatsRow.tsx`) — template copy, not real
+   patient feedback or measured figures.
 
 ```bash
 npm install

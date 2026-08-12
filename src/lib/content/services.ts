@@ -13,7 +13,7 @@ export type Treatment = {
 export const treatments: Treatment[] = [
   {
     slug: "invisalign-braces",
-    title: "Invisalign / Braces",
+    title: "Aligners & Braces",
     description:
       "Straighten your teeth discreetly\nwith modern orthodontic solutions.",
     image: "https://framerusercontent.com/images/0YefLnUkjvjvkhfOYIJW5Su5dI.jpg",
@@ -155,7 +155,7 @@ export const careCategories = [
   },
   {
     title: "Cosmetic dentistry",
-    body: "Whitening, veneers, bonding, and Invisalign — subtle, natural-looking improvements planned digitally before we ever touch a tooth.",
+    body: "Whitening, veneers, bonding, and clear aligners — subtle, natural-looking improvements planned digitally before we ever touch a tooth.",
   },
   {
     title: "Restorative treatment",

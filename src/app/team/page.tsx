@@ -11,19 +11,19 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Our Team",
   description:
-    "Meet the experienced dentists and specialists behind every healthy, confident smile at Dentora.",
+    "Meet the experienced dentists and specialists behind every healthy, confident smile at Arihant.",
   alternates: { canonical: "/team" },
   openGraph: { title: `Our Team – ${site.name}`, url: "/team" },
 };
 
 const philosophy = [
   {
-    title: "Board-certified specialists",
-    body: "Orthodontics, periodontics, endodontics, and oral surgery — each led by a certified specialist, not a generalist.",
+    title: "Qualified across disciplines",
+    body: "Orthodontics, gum care, root canal treatment, and oral surgery — handled in-house, and referred on when a case genuinely calls for it.",
   },
   {
     title: "Always learning",
-    body: "40+ hours of continuing education per clinician every year, so treatment plans reflect current evidence, not habit.",
+    body: "We keep up with continuing education so treatment plans reflect current evidence, not habit.",
   },
   {
     title: "Gentle by training",
@@ -74,9 +74,8 @@ export default function TeamPage() {
               plan instead of three separate referrals.
             </p>
             <p className="text-[var(--fs-body)] leading-[1.65] text-[var(--color-muted-strong)]">
-              Every clinician at Dentora completes at least 40 hours of continuing
-              education each year, and our hygienists and assistants train alongside
-              them. When techniques improve, our patients feel it first.
+              Our clinicians keep their training current, and our assistants learn
+              alongside them. When techniques improve, our patients feel it first.
             </p>
           </Reveal>
         </div>

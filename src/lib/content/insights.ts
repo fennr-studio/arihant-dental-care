@@ -66,7 +66,7 @@ export const posts: Post[] = [
     body: [
       {
         type: "p",
-        text: "Whitening is the most requested cosmetic treatment at Dentora — and the one with the most misinformation around it. Charcoal pastes, lemon juice, LED kits from social media: some are useless, some are actively harmful. Here's an honest breakdown.",
+        text: "Whitening is the most requested cosmetic treatment at Arihant — and the one with the most misinformation around it. Charcoal pastes, lemon juice, LED kits from social media: some are useless, some are actively harmful. Here's an honest breakdown.",
       },
       { type: "h2", text: "What actually whitens teeth" },
       {
@@ -86,7 +86,7 @@ export const posts: Post[] = [
   },
   {
     slug: "your-first-visit",
-    title: "What to Expect at Your First Dentora Visit",
+    title: "What to Expect at Your First Arihant Visit",
     excerpt:
       "A step-by-step walkthrough of your first appointment — from digital scans to your personalized care plan — so there are no surprises.",
     date: "2026-05-22",
@@ -99,7 +99,7 @@ export const posts: Post[] = [
     body: [
       {
         type: "p",
-        text: "A first dental visit shouldn't feel like a mystery. At Dentora, your first appointment is about understanding — your history, your goals, and the current state of your oral health — before anyone recommends anything.",
+        text: "A first dental visit shouldn't feel like a mystery. At Arihant, your first appointment is about understanding — your history, your goals, and the current state of your oral health — before anyone recommends anything.",
       },
       { type: "h2", text: "Step by step: your first hour with us" },
       {

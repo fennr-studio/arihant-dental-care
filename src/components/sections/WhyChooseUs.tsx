@@ -38,7 +38,7 @@ export function WhyChooseUs() {
             <div
               className="mt-9 inline-flex items-stretch overflow-hidden rounded-[var(--radius-btn)] bg-[var(--color-surface)]"
               role="group"
-              aria-label="Reasons to choose Dentora"
+              aria-label="Reasons to choose Arihant"
             >
               <button
                 type="button"

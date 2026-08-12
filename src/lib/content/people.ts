@@ -7,59 +7,40 @@ export type Doctor = {
 };
 
 /**
- * Names and roles are transcribed from the reference. The team portraits are
- * served from a CMS collection whose image URLs aren't exposed in the public
- * markup, so each doctor is paired with the closest clinical portrait from the
- * same design. See README → Missing assets.
+ * ─────────────────────────────────────────────────────────────────────────
+ * BLOCKED — NEEDS REAL DATA FROM THE CLINIC BEFORE LAUNCH.
+ *
+ * The six names that shipped here previously ("Dr. Michael Chen" et al.)
+ * were invented by the Framer template. They have been removed rather than
+ * translated, because inventing a roster of clinicians for a real practice
+ * misrepresents who actually treats patients.
+ *
+ * Only one dentist is attested for this clinic in public listings —
+ * Dr. Veena Surana — and even that comes from a directory aggregator, not
+ * from the practice. The `image` below is stock photography from the
+ * original design, NOT a photograph of her: shipping it as her portrait
+ * would misrepresent a real, named person.
+ *
+ * Before launch, replace with the clinic's actual roster and actual
+ * photographs. Each entry needs: name, role, image URL, and the image's
+ * intrinsic width/height.
+ * ─────────────────────────────────────────────────────────────────────────
  */
 export const doctors: Doctor[] = [
   {
-    name: "Dr. Michael Chen",
-    role: "Orthodontic Specialist",
-    image: "https://framerusercontent.com/images/KpMm9nDldJ0RmVtdfvgU5DR4.jpg",
-    width: 3456,
-    height: 5184,
-  },
-  {
-    name: "Dr. Alexander Reed",
-    role: "Lead Prosthodontist",
-    image: "https://framerusercontent.com/images/NH1QdaA53DhckZnK1bvEEmtd9kU.jpg",
-    width: 5472,
-    height: 3648,
-  },
-  {
-    name: "Dr. James Carter",
-    role: "General & Family Dentist",
+    name: "Dr. Veena Surana",
+    role: "Dentist — placeholder portrait, awaiting real photograph",
     image: "https://framerusercontent.com/images/CuTyL9rMo7VVPtAHW1CiC23VDZI.jpg",
     width: 3082,
     height: 4623,
   },
-  {
-    name: "Dr. Benjamin Hayes",
-    role: "Cosmetic Dentist",
-    image: "https://framerusercontent.com/images/WnAisXVuR68xBuY0hpAs4TxKQZE.jpg",
-    width: 4624,
-    height: 3083,
-  },
-  {
-    name: "Dr. Ethan Walker",
-    role: "Oral & Implant Surgeon",
-    image: "https://framerusercontent.com/images/RLgbdYUA1KCkNBldJc1ghckWe0.jpg",
-    width: 4672,
-    height: 7008,
-  },
-  {
-    name: "Dr. Daniel Brooks",
-    role: "Orthodontic Specialist",
-    image: "https://framerusercontent.com/images/bROAZRxcRGEHnYz1V1VDgUgBlZQ.jpg",
-    width: 5184,
-    height: 3456,
-  },
 ];
 
 /**
- * The reference carousel exposes one testimonial in static markup; the two
- * that follow are written in the same voice. See README → Inferred content.
+ * PLACEHOLDER — these are template copy, not real patient feedback. Presenting
+ * invented quotes as testimonials for a real practice is fabricated review
+ * content; replace with genuine, consented patient quotes (or delete the
+ * section) before launch.
  */
 export const testimonials = [
   {
@@ -92,8 +73,8 @@ export const faqs = [
     a: "It starts with a conversation, not a chair. We ask about your history, sensitivities, and goals, then take digital X-rays and a 3D intraoral scan — no impression trays. You leave with a written plan and, in most cases, a gentle cleaning.",
   },
   {
-    q: "Do you accept dental insurance?",
-    a: "We work with most major providers and file claims on your behalf. You'll get an itemized estimate before treatment begins, so the price we quote is the price you pay.",
+    q: "How does payment work?",
+    a: "You'll get an itemised estimate before treatment begins, so the price we quote is the price you pay. Longer courses of treatment can be staged across visits — ask us at your consultation.",
   },
   {
     q: "How often should I visit the dentist?",
@@ -105,11 +86,11 @@ export const faqs = [
   },
   {
     q: "What cosmetic dental treatments do you offer?",
-    a: "Whitening, porcelain veneers, composite bonding, and Invisalign. Each one is planned digitally first, so you can see the projected result before we begin.",
+    a: "Whitening, porcelain veneers, composite bonding, and clear aligners. Each one is planned digitally first, so you can see the projected result before we begin.",
   },
   {
-    q: "Is Invisalign right for me?",
-    a: "It suits most mild to moderate crowding, spacing, and bite issues. Complex rotations or significant bite correction may still be better served by braces — a scan and consultation will tell us which.",
+    q: "Are clear aligners right for me?",
+    a: "They suit most mild to moderate crowding, spacing, and bite issues. Complex rotations or significant bite correction may still be better served by braces — a scan and consultation will tell us which.",
   },
   {
     q: "How can I book an appointment?",

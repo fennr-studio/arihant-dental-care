@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Insights",
   description:
-    "Practical dental health advice, treatment guides, and news from the Dentora team.",
+    "Practical dental health advice, treatment guides, and news from the Arihant team.",
   alternates: { canonical: "/insights" },
   openGraph: { title: `Insights – ${site.name}`, url: "/insights" },
 };
